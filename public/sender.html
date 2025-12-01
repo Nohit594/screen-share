@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Sender - Screen Share</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="container">
+    <h1>Sender (Mobile)</h1>
+    <p>Enter a session code. Use the same code on your TV.</p>
+
+    <input type="text" id="roomId" placeholder="Session Code (e.g. 123456)" />
+    <button id="joinBtn">Join Session</button>
+
+    <br />
+    <button id="startShareBtn" disabled>Start Screen Share</button>
+    <button id="stopShareBtn" disabled style="background-color: #ef4444;">Stop Screen Share</button>
+
+    <div class="video-container">
+      <!-- Optional local preview -->
+      <video id="localVideo" autoplay playsinline muted></video>
+    </div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="sender.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Receiver - Screen Share</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="container">
+    <h1>Receiver (TV / PC)</h1>
+    <p>Enter the same session code as the sender.</p>
+
+    <input type="text" id="roomId" placeholder="Session Code (e.g. 123456)" />
+    <button id="joinBtn">Join Session</button>
+    <button id="fullScreenBtn" disabled>Full Screen</button>
+
+    <div class="video-container">
+      <video id="remoteVideo" autoplay playsinline></video>
+    </div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="receiver.js"></script>
+</body>
+
+</html>
